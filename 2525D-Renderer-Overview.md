@@ -3,6 +3,9 @@ Library available here:
 
 [JavaDocs](https://missioncommand.github.io/javadoc/2525D/typescript/index.html)
 
+For additional topics like adding custom symbols or interpreting GeoJSON or GeoSVG output,  
+see the [java wiki page](https://github.com/missioncommand/mil-sym-java/wiki)
+
 1 OVERVIEW
 ==========
 
