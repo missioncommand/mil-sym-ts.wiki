@@ -64,8 +64,6 @@ IOS 7.1: Safari
 Android 4.3: Chrome 33+  
 Windows Phone 8: IE
 
-See compatibility chart for more detail:
-[Single Point Rendering Web Browser Compatibility Chart](https://github.com/missioncommand/mil-sym-js/blob/master/Browser%20Compatibility.md)
 
 ### 1.2.2 Multi Point Requirements  
 Should work on any current browser  
@@ -117,13 +115,13 @@ The fonts are necessary for html5 canvas rendering. [Make sure fonts are loaded 
 # 3	RENDERING   
 
 ## 3.1	CONFIGURING THE RENDERER FOR YOUR NEEDS  
-The “RendererSettings” object will let you set some default rendering values.  It is accessible at ["armyc2.c2sd.renderer.utilities.RendererSettings”](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/utilities/RendererSettings.js).  
+The “RendererSettings” object will let you set some default rendering values.   
 
     RendererSettings.setSymbologyStandard(RendererSettings.Symbology_2525C);  
     RendererSettings.setTextOutlineWidth(1);  
 
 ## 3.2	SINGLEPOINT ICON SYMBOLOGY
-Singlepoint rendering is provided by the [MilStdIconRenderer object](https://github.com/missioncommand/mil-sym-js/blob/master/web/js/src/armyc2/c2sd/renderer/MilStdIconRenderer.js)  
+Singlepoint rendering is provided by the MilStdIconRenderer
 You would typically render a single point via the code snippet below:  
 
 	var ii = armyc2.c2sd.renderer.MilStdIconRenderer.Render("SUGDUSAT----***",modifiers);  
