@@ -29,7 +29,6 @@ Java Targeting Java 8.
 The “RendererSettings” object will let you set some default rendering values. It is accessible at "armyc2.c5isr.renderer.utilities.RendererSettings”.
 
     RendererSettings.getInstance().setCacheEnabled(true); //Does not apply to JavaScript or SVG Rendering
-    //Initialize the Icon Renderer.C5Ren.initialize(path); //JavaScript only
     MilStdIconRenderer mir = MilStdIconRenderer.getInstance();
     mir.init(this); //Android only
     
