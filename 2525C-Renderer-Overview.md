@@ -17,35 +17,36 @@ Updated			10/31/2014 - Added GeoJSON format and noted new toSVG function off of 
 Updated			08/26/2016 - Added new feature SVG format information for singlepoints  
 Updated			10/21/2016 - Updated information on rendering multipoints with web workers  
 Updated			12/21/2018 - Fixed TOC links
+Updated			07/29/2025 - Fixed TOC links
 
 	
-[1	Overview](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#1overview)  
-[1.1	Features](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#11features)  
-[1.2	System Requirements](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#12-system-requirements)  
-[2	Setting up the JavaScript Renderer for Use](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#2setting-up-the-javascript-renderer-for-use)  
-[2.1	Compile the mil-sym-js project](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#21compile-the-mil-sym-js-project)  
-[2.2	Loading the JavaScript Renderer in your page](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#22loading-the-javascript-renderer-in-your-page)  
-[3	Rendering](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#3rendering)  
-[3.1	Configuring the Renderer for your Needs](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#31configuring-the-renderer-for-your-needs)  
-[3.2	Singlepoint Icon Symbology](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#32singlepoint-icon-symbology)	  
-[3.2.1	Setting Modifiers](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#321setting-modifiers)  
-[3.2.2	Setting Attributes](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#322setting-attributes)  
-[3.2.3	Getting your Image (ImageInfo)](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#323getting-your-image-imageinfo)  
-[3.2.4	Rendering Your Image via HTML5 Canvas](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#324rendering-your-image-via-html5-canvas)  
-[3.2.5	Rendering Your Image via Data URL](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#325rendering-your-image-via-data-url)  
-[3.2.6	Rendering Your Image via jQuery plugin](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#326rendering-your-image-via-jquery-plugin)  
-[3.2.7  Make Sure The Fonts Are Loaded Before Trying To Render](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#327make-sure-the-fonts-are-loaded-before-trying-to-render)  
-[3.2.8  Rendering Singlepoints as SVG](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#328-rendering-your-symbol-as-an-svg)  
-[3.3	Multipoint Symbology](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#33multipoint-symbology)  
-[3.3.1	Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#331required-parameters-for-multipoint-symbology)  
-[3.3.2  Rendering Multipoint Symbology in a Web Worker](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#332rendering-multipoint-symbology-in-a-web-worker-for-multithreaded-rendering)  
-[4 SymbolUtilties](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#4symbolutilities)  
-[4.1 getBasicSymbolID()](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#41getbasicsymbolid)  
-[4.2 hasModifier()](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#42hasmodifier)  
-[4.3 isMultiPoint()](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#43ismultipoint)  
-[5 The Symbol Definition Table](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#5the-symbol-definition-table)  
-[5.1 hasSymbolDef()](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#51hassymboldef)  
-[5.2 getSymbolDef()](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#52getsymboldef)  
+[1	Overview](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#1overview)  
+[1.1	Features](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#11features)  
+[1.2	System Requirements](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#12-system-requirements)  
+[2	Setting up the JavaScript Renderer for Use](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#2setting-up-the-javascript-renderer-for-use)  
+[2.1	Compile the mil-sym-js project](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#21compile-the-mil-sym-js-project)  
+[2.2	Loading the JavaScript Renderer in your page](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#22loading-the-javascript-renderer-in-your-page)  
+[3	Rendering](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#3rendering)  
+[3.1	Configuring the Renderer for your Needs](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#31configuring-the-renderer-for-your-needs)  
+[3.2	Singlepoint Icon Symbology](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#32singlepoint-icon-symbology)	  
+[3.2.1	Setting Modifiers](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#321setting-modifiers)  
+[3.2.2	Setting Attributes](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#322setting-attributes)  
+[3.2.3	Getting your Image (ImageInfo)](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#323getting-your-image-imageinfo)  
+[3.2.4	Rendering Your Image via HTML5 Canvas](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#324rendering-your-image-via-html5-canvas)  
+[3.2.5	Rendering Your Image via Data URL](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#325rendering-your-image-via-data-url)  
+[3.2.6	Rendering Your Image via jQuery plugin](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#326rendering-your-image-via-jquery-plugin)  
+[3.2.7  Make Sure The Fonts Are Loaded Before Trying To Render](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#327make-sure-the-fonts-are-loaded-before-trying-to-render)  
+[3.2.8  Rendering Singlepoints as SVG](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#328-rendering-your-symbol-as-an-svg)  
+[3.3	Multipoint Symbology](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#33multipoint-symbology)  
+[3.3.1	Required Parameters for Multipoint Symbology](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#331required-parameters-for-multipoint-symbology)  
+[3.3.2  Rendering Multipoint Symbology in a Web Worker](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#332rendering-multipoint-symbology-in-a-web-worker-for-multithreaded-rendering)  
+[4 SymbolUtilties](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#4symbolutilities)  
+[4.1 getBasicSymbolID()](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#41getbasicsymbolid)  
+[4.2 hasModifier()](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#42hasmodifier)  
+[4.3 isMultiPoint()](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#43ismultipoint)  
+[5 The Symbol Definition Table](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#5the-symbol-definition-table)  
+[5.1 hasSymbolDef()](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#51hassymboldef)  
+[5.2 getSymbolDef()](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#52getsymboldef)  
 
 
 # 1	OVERVIEW
@@ -110,7 +111,7 @@ The top of your html page should look similar to the snippet below:
 	<script src="sm-bc.min.js" type="text/javascript" ></script>
 
 This loads the required font files via the css file and pulls in the concatenated JavaScript renderer file.  
-The fonts are necessary for html5 canvas rendering. [Make sure fonts are loaded before rendering.](https://github.com/missioncommand/mil-sym-js/wiki/Developer%27s-Guide#327----make-sure-the-fonts-are-loaded-before-trying-to-render)
+The fonts are necessary for html5 canvas rendering. [Make sure fonts are loaded before rendering.](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#327----make-sure-the-fonts-are-loaded-before-trying-to-render)
 
 # 3	RENDERING   
 
