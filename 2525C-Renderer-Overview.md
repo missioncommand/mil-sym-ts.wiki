@@ -111,7 +111,7 @@ The top of your html page should look similar to the snippet below:
 	<script src="sm-bc.min.js" type="text/javascript" ></script>
 
 This loads the required font files via the css file and pulls in the concatenated JavaScript renderer file.  
-The fonts are necessary for html5 canvas rendering. [Make sure fonts are loaded before rendering.](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#327----make-sure-the-fonts-are-loaded-before-trying-to-render)
+The fonts are necessary for html5 canvas rendering. [Make sure fonts are loaded before rendering.](https://github.com/missioncommand/mil-sym-ts/wiki/2525C-Renderer-Overview#327make-sure-the-fonts-are-loaded-before-trying-to-render)
 
 # 3	RENDERING   
 
