@@ -1,5 +1,6 @@
 [mil-sym-js.release.v0.3.37](https://missioncommand.github.io/oldReleases/mil-sym-js.release.v0.3.37.zip)  
 [mil-sym-js.release.v0.3.40](https://missioncommand.github.io/oldReleases/mil-sym-js.release_candidate.v0.3.40.zip)  
+[mil-sym-js.release.v0.3.42-RC1](https://missioncommand.github.io/oldReleases/mil-sym-js.release_candidate.v0.3.42-RC1.zip)
 
 **MIL SYMBOLOGY JAVASCRIPT RENDERER**
 
