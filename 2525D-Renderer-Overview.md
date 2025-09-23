@@ -432,3 +432,29 @@ This MSInfo object provides information such as:
 *   Max Point Count
 *   Modifiers (An ArrayList of the modifier constant ID that the symbol has)
 
+6 SectorModUtils
+==========
+The SectorModUtils object will provide information about sector modifiers
+
+6.1 getSectorModList
+-------------
+```
+armyc2.c5isr.renderer.utilities.getSectorModList(int version, int symbolSet, int location) 
+```
+
+version - like SymbolID.Version_2525Dch1 or SymbolID.Version_2525Ech1. Only tracks sector mods for these 2 versions.  
+symbolSet - like SymbolID.SymbolSet_Air; use 0 for Common Modifiers as they are not tied to a symbol set.  
+location - 1 for top, 2 for bottom  
+Returns an ArrayList of String[] like ["00","Unspecified"],["01","Attack/Strike"]  
+
+6.2 getName
+-------------
+```
+armyc2.c5isr.renderer.utilities.getName(int version, int symbolSet, int location, String code) 
+```
+
+version - like SymbolID.Version_2525Dch1 or SymbolID.Version_2525Ech1. Only tracks sector mods for these 2 versions.  
+symbolSet - like SymbolID.SymbolSet_Air; use 0 for Common Modifiers as they are not tied to a symbol set.  
+location - 1 for top, 2 for bottom  
+code - like "01" or "100"  
+Returns the name of the sector modifier  
