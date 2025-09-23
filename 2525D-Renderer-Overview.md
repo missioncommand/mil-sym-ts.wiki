@@ -439,18 +439,18 @@ The SectorModUtils object will provide information about sector modifiers
 6.1 getSectorModList
 -------------
 ```
-armyc2.c5isr.renderer.utilities.getSectorModList(int version, int symbolSet, int location) 
+armyc2.c5isr.renderer.utilities.getSectorModList(version:number, symbolSet:number, location:number) 
 ```
 
 version - like SymbolID.Version_2525Dch1 or SymbolID.Version_2525Ech1. Only tracks sector mods for these 2 versions.  
 symbolSet - like SymbolID.SymbolSet_Air; use 0 for Common Modifiers as they are not tied to a symbol set.  
 location - 1 for top, 2 for bottom  
-Returns an ArrayList of String[] like ["00","Unspecified"],["01","Attack/Strike"]  
+Returns an Array of string[] like ["00","Unspecified"],["01","Attack/Strike"]  
 
 6.2 getName
 -------------
 ```
-armyc2.c5isr.renderer.utilities.getName(int version, int symbolSet, int location, String code) 
+armyc2.c5isr.renderer.utilities.getName(version:number, symbolSet:number, location:number, code:string) 
 ```
 
 version - like SymbolID.Version_2525Dch1 or SymbolID.Version_2525Ech1. Only tracks sector mods for these 2 versions.  
