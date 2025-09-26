@@ -4,9 +4,9 @@
 [mil-sym-js.v0.3.43](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.43.zip)  
 [mil-sym-js.v0.3.44](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.44.zip)  
 
-[Simple Interactive Tester](https://missioncommand.github.io/js-samples/2525C/singlePointTester3.html)
-[Multipoint Web Worker Example](https://missioncommand.github.io/js-samples/2525C/multiPointTesterWebWorker.html)
-[SinglePoint Web Worker Example](https://missioncommand.github.io/js-samples/2525C/singlePointSVGTesterWebWorker.html)
+[Simple Interactive Tester](https://missioncommand.github.io/js-samples/2525C/singlePointTester3.html)  
+[Multipoint Web Worker Example](https://missioncommand.github.io/js-samples/2525C/multiPointTesterWebWorker.html)  
+[SinglePoint Web Worker Example](https://missioncommand.github.io/js-samples/2525C/singlePointSVGTesterWebWorker.html)  
 
 **MIL SYMBOLOGY JAVASCRIPT RENDERER**
 
