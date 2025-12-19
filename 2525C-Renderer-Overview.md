@@ -3,6 +3,7 @@
 [mil-sym-js.release.v0.3.42-RC1](https://missioncommand.github.io/oldReleases/mil-sym-js.release_candidate.v0.3.42-RC1.zip)  
 [mil-sym-js.v0.3.43](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.43.zip)  
 [mil-sym-js.v0.3.45](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.45.zip)  
+release notes in zip file
 
 [Simple Interactive Tester](https://missioncommand.github.io/js-samples/2525C/singlePointTester3.html)  
 [Multipoint Web Worker Example](https://missioncommand.github.io/js-samples/2525C/multiPointTesterWebWorker.html)  
