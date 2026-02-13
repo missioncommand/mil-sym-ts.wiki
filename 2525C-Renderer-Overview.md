@@ -4,6 +4,7 @@
 [mil-sym-js.v0.3.43](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.43.zip)  
 [mil-sym-js.v0.3.45](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.45.zip)  
 [mil-sym-js.v0.3.46](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.46.zip)  
+[mil-sym-js.v0.3.47](https://missioncommand.github.io/oldReleases/mil-sym-js.v0.3.47.zip)  
 release notes in zip file
 
 [Simple Interactive Tester](https://missioncommand.github.io/js-samples/2525C/singlePointTester3.html)  
